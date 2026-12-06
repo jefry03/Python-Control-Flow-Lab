@@ -11,6 +11,7 @@
 # - If `python_is_fun` is `True`, print the message "Python is fun!"
 
 def print_greeting():
+    pass
     python_is_fun = True
     if python_is_fun:
         print("Python is fun!")
@@ -70,6 +71,7 @@ check_letter()
 # - Use a conditional statement to check if the age meets the minimum voting age requirement.
 
 def check_voting_eligibility():
+    
     voting_age = 18
     age_input = input("Please enter your age: ")
     age = int(age_input)
@@ -138,12 +140,11 @@ calculate_dog_years()
 def weather_advice():
     cold = input("Is it cold? (yes/no): ").lower() == "yes"
     raining = input("Is it raining? (yes/no): ").lower() == "yes"
-
     if cold and raining:
         print("Wear a waterproof coat.")
-    elif cold:
+    elif cold and not raining:
         print("Wear a warm coat.")
-    elif raining:
+    elif not cold and raining:
         print("Carry an umbrella.")
     else:
         print("Wear light clothing.")
